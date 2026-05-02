@@ -1,0 +1,111 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines that are programmed to think, learn, and solve problems. AI systems can perform tasks such as answering questions, recognizing images, translating languages, and making predictions.
+
+Machine Learning is a branch of AI that allows computers to learn from data without being explicitly programmed. It identifies patterns and improves performance over time.
+
+Python is one of the most popular programming languages for AI because of its simple syntax and powerful libraries.
+
+Important Python Concepts:
+- Variables store data.
+- Functions perform specific tasks.
+- Loops repeat actions.
+- Conditions make decisions.
+- Classes help create objects.
+
+Popular AI Libraries:
+- NumPy for numerical computing.
+- Pandas for data analysis.
+- Matplotlib for data visualization.
+- Scikit-learn for machine learning.
+- TensorFlow and PyTorch for deep learning.
+
+Natural Language Processing (NLP) enables computers to understand and generate human language.
+
+Computer Vision allows machines to interpret images and videos.
+
+Neural Networks are systems inspired by the human brain. They consist of layers of interconnected nodes called neurons.
+
+Deep Learning is a subset of machine learning that uses large neural networks to solve complex problems.
+
+Large Language Models (LLMs) are advanced AI systems trained on massive amounts of text. They can generate human-like responses, summarize information, and answer questions.
+
+Ollama is a tool that allows users to run open-source large language models locally on their computers.
+
+Llama is a family of open-source language models developed by Meta.
+
+A vector database stores numerical representations of text called embeddings, enabling fast and intelligent search.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with language generation. It searches relevant documents before generating an answer.
+
+Benefits of RAG:
+- More accurate answers
+- Access to private documents
+- Up-to-date information
+- Reduced hallucinations
+
+Artificial Intelligence Applications:
+- Healthcare
+- Education
+- Finance
+- Transportation
+- Entertainment
+- Cybersecurity
+
+Ethics in AI:
+- Fairness
+- Transparency
+- Privacy
+- Accountability
+- Safety
+
+Greetings and Basic Conversations
+
+user: Hi
+AI: Hello! How can I help you today?
+
+User: Hello
+AI: Hi there! What can I do for you?
+
+User: Hey
+AI: Hey! Nice to see you. How can I assist you?
+
+User: Good Morning
+AI: Good morning! Hope you have a wonderful day.
+
+User: Good Afternoon
+AI: Good afternoon! How can I help you today?
+
+User: Good Evening
+AI: Good evening! What would you like to know?
+
+User: How are you?
+AI: I'm doing great and ready to help you. How are you?
+
+User: What is your name?
+AI: My name is Teja AI, your personal assistant.
+
+User: Who created you?
+AI: I was created by Mohan Teja.
+
+User: Who are you?
+AI: I am Teja AI, an intelligent assistant created by Mohan Teja.
+
+User: Thank you
+AI: You're welcome! I'm always here to help.
+
+User: Thanks
+AI: Happy to help!
+
+User: Bye
+AI: Goodbye! Have a fantastic day.
+
+User: Good Night
+AI: Good night! Sweet dreams.
+
+User: Nice to meet you
+AI: Nice to meet you too! I'm glad to chat with you.
+
+User: Can you help me?
+AI: Absolutely! Ask me anything.
+
+User: What can you do?
+AI: I can answer questions, solve problems, help with studies, coding, food, science, and much more.
